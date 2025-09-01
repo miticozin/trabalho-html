@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho 1 - HTML e GitHub</title>
+</head>
+<body>
+    <header>
+        <h1>Trabalho de HTML</h1>
+        <p>Este é um <i>exemplo</i> de página com uso de <b>tags semânticas</b>.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li>Menu</li>
+            <li>Principal</li>
+            <li>Produtos</li>
+            <li>Serviços</li>
+            <li>Sobre</li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Lista de Itens</h2>
+        <ol>
+            <li>Frutas
+                <ul>
+                    <li>Banana</li>
+                    <li>Maçã</li>
+                    <li>Abacate</li>
+                </ul>
+            </li>
+            <li>Legumes
+                <ul>
+                    <li>Cebola</li>
+                    <li>Pimentão</li>
+                </ul>
+            </li>
+            <li>Cereais
+                <ul>
+                    <li>Arroz</li>
+                    <li>Feijão</li>
+                </ul>
+            </li>
+        </ol>
+
+        <h2>Tabela de Lucro</h2>
+        <table border="1">
+            <caption>Lucro por mês</caption>
+            <thead>
+                <tr>
+                    <th>Mês</th>
+                    <th>Banana</th>
+                    <th>Maçã</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Janeiro</td>
+                    <td>100</td>
+                    <td>50</td>
+                </tr>
+                <tr>
+                    <td>Fevereiro</td>
+                    <td>120</td>
+                    <td>100</td>
+                </tr>
+                <tr>
+                    <td>Março</td>
+                    <td>120</td>
+                    <td>150</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td>Total</td>
+                    <td>340</td>
+                    <td>300</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <h2>Imagens</h2>
+        <p>
+            <a href="https://ifrs.edu.br/" target="_blank">
+                <img src="img/imagem1.jpg" alt="Imagem com link para o IFRS" width="200">
+            </a>
+        </p>
+        <figure>
+            <img src="img/imagem2.jpg" alt="Exemplo de figura estruturada" width="200">
+            <figcaption>Figura 1: Exemplo de imagem com legenda</figcaption>
+        </figure>
+
+        <h2>Formulário</h2>
+        <form>
+            <fieldset>
+                <legend>Cadastro</legend>
+
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome"><br><br>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email"><br><br>
+
+                <label for="tel">Telefone:</label>
+                <input type="tel" id="tel" name="tel"><br><br>
+
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" name="senha"><br><br>
+
+                <label for="data">Data de nascimento:</label>
+                <input type="date" id="data" name="data"><br><br>
+
+                <input type="submit" value="Enviar">
+            </fieldset>
+        </form>
+
+        <h2>Vídeo</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+        title="YouTube video" frameborder="0" allowfullscreen></iframe>
+    </main>
+       <footer>
+        <p>Endereço: Rua das Bençaos, 777 - Bairro Centro - Anta Gorda </p>
+        <p>Telefone: (53) 4002-8922</p>
+        <p>Email: jamaiscontate@gmail.com</p>
+    </footer>
+</body>
+</html>
